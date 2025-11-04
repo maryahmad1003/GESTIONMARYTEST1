@@ -1,2 +1,0 @@
-# gestionbanquemary
-# GESTIONMARYTEST
